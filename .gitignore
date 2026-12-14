@@ -7,3 +7,22 @@ Thumbs.db
 *~
 .env
 *.log
+
+# KiCad transient, lock, cache, and backup files
+*.lck
+~*.lck
+fp-info-cache
+*-backups/
+_autosave-*
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*.tmp
+*.000
+*.erc
+*.drc
+*.rpt
+*-cache.lib
+*.dcm.bak
